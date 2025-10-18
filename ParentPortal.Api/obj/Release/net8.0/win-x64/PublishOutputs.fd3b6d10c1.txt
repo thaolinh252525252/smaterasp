@@ -1,0 +1,13 @@
+J:\SmarterASP\ParentPortal.Api\publish\ParentPortal.Api.exe
+J:\SmarterASP\ParentPortal.Api\publish\web.config
+J:\SmarterASP\ParentPortal.Api\publish\appsettings.Development.json
+J:\SmarterASP\ParentPortal.Api\publish\appsettings.json
+J:\SmarterASP\ParentPortal.Api\publish\ParentPortal.Api.dll
+J:\SmarterASP\ParentPortal.Api\publish\ParentPortal.Api.deps.json
+J:\SmarterASP\ParentPortal.Api\publish\ParentPortal.Api.runtimeconfig.json
+J:\SmarterASP\ParentPortal.Api\publish\ParentPortal.Api.pdb
+J:\SmarterASP\ParentPortal.Api\publish\Microsoft.AspNetCore.OpenApi.dll
+J:\SmarterASP\ParentPortal.Api\publish\Microsoft.OpenApi.dll
+J:\SmarterASP\ParentPortal.Api\publish\Swashbuckle.AspNetCore.Swagger.dll
+J:\SmarterASP\ParentPortal.Api\publish\Swashbuckle.AspNetCore.SwaggerGen.dll
+J:\SmarterASP\ParentPortal.Api\publish\Swashbuckle.AspNetCore.SwaggerUI.dll

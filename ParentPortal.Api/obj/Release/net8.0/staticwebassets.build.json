@@ -1,0 +1,19 @@
+{
+  "Version": 1,
+  "Hash": "U64Owu7UQRcgpdToQDtBYp5G06Nnc6Wc3O3bW+RSOHc=",
+  "Source": "ParentPortal.Api",
+  "BasePath": "_content/ParentPortal.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "ParentPortal.Api\\wwwroot",
+      "Source": "ParentPortal.Api",
+      "ContentRoot": "J:\\SmarterASP\\ParentPortal.Api\\wwwroot\\",
+      "BasePath": "_content/ParentPortal.Api",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": []
+}
